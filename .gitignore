@@ -1,0 +1,33 @@
+# Data folder
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
+# Temporary files
+tmp/
+.cache/
+
+# IDE
+.vscode/
+.idea/
